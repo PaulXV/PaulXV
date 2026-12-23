@@ -1,6 +1,7 @@
 ## Hi there, I'm Paolo! 👋
 
 - 🎓 Just graduated from ITS Alto Adriatico, PN - now a <b>Jr Full-Stack Dev!</b>
+- 🎓 Still studying tho at University of Udine (UNIUD)
 - ⚒️ Working at PMP Industries S.p.A - Software Developer
 - ❓ I’m looking for help with QT/QML
 - 📚 Currently learning by myself: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/svelte/svelte-original.svg" width="15"/> SvelteKit,
